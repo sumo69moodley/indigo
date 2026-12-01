@@ -377,10 +377,12 @@ footer a:hover{color:#fff}
   .wa-float{display:none}
   .menu{display:none}
   .burger{display:grid}
-  .mobile-menu{display:block;position:fixed;inset:0;z-index:95;background:var(--ink);color:#fff;padding:100px 30px 30px;transform:translateY(-100%);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
-  .mobile-menu.on{transform:none}
-  .mobile-menu a{display:block;font-family:var(--serif);font-size:2.4rem;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.08)}
-  .mobile-menu .btn{margin-top:30px;font-family:var(--sans);font-size:1rem;border:0}
+  .mobile-menu{display:block;position:fixed;left:auto;right:12px;width:min(260px,calc(100vw - 24px));top:var(--mt,80px);z-index:95;background:var(--paper);border:1px solid var(--line);border-radius:18px;box-shadow:0 24px 60px -20px rgba(17,24,58,.4);padding:6px;opacity:0;visibility:hidden;transform:translateY(-8px) scale(.98);transform-origin:top right;transition:opacity .22s,transform .22s,visibility .22s}
+  .mobile-menu.on{opacity:1;visibility:visible;transform:none}
+  .mobile-menu a:not(.btn){display:flex;align-items:center;justify-content:space-between;padding:10px 14px;font-size:.94rem;font-weight:500;color:var(--text);border-radius:12px}
+  .mobile-menu a:not(.btn)::after{content:"";width:7px;height:7px;border-right:1.5px solid var(--muted);border-top:1.5px solid var(--muted);transform:rotate(45deg);opacity:.7}
+  .mobile-menu a:not(.btn):hover,.mobile-menu a:not(.btn):active{background:rgba(107,91,210,.08);color:var(--indigo)}
+  .mobile-menu .btn{display:flex;width:100%;justify-content:center;margin-top:6px;padding:10px;font-size:.86rem;box-shadow:none}
   .hero{height:auto;min-height:0}
   .slide{position:absolute}
   .slide.active{position:relative}
@@ -474,7 +476,7 @@ footer a:hover{color:#fff}
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
         <span class="cart-count" id="cartCount">0</span>
       </button>
-      <button class="icon-btn burger" id="burger" aria-label="Open menu">
+      <button class="icon-btn burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
       </button>
     </div>
@@ -722,6 +724,7 @@ const WA = '27745547444';
 const $ = (s,el=document)=>el.querySelector(s);
 const $$ = (s,el=document)=>[...el.querySelectorAll(s)];
 const R = n => 'R' + n.toLocaleString('en-ZA');
+const nav = document.querySelector('header.nav');
 
 /* ---------- SVG ART LIBRARY ---------- */
 let U = 0;
@@ -1035,7 +1038,7 @@ function openModal(id){const p=byId[id];
   modal.classList.add('on');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';setTimeout(()=>$('.m-close').focus(),50)}
 function closeModal(){if(!modal.classList.contains('on'))return;modal.classList.remove('on');modal.setAttribute('aria-hidden','true');document.body.style.overflow=''}
 modal.addEventListener('click',e=>{if(e.target.closest('[data-close]'))closeModal()});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal();closeCart();$('#mobileMenu').classList.remove('on')}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal();closeCart();setMenu(false)}});
 
 /* ---------- GLOBAL DELEGATION ---------- */
 document.addEventListener('click',e=>{
@@ -1044,10 +1047,20 @@ document.addEventListener('click',e=>{
   const c=e.target.closest('[data-cat]'); if(c){setFilter(c.dataset.cat)}
   if(e.target.closest('[data-opencart]')){openCart();$('#toast').classList.remove('on')}
   if(e.target.closest('[data-focus-search]')){setTimeout(()=>$('#q').focus({preventScroll:true}),600)}
-  if(e.target.closest('#mobileMenu a')) $('#mobileMenu').classList.remove('on');
+  if(e.target.closest('#mobileMenu a')) setMenu(false);
 });
 document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('.thumb[data-view]')){e.preventDefault();openModal(e.target.dataset.view)}});
-$('#burger').onclick=()=>$('#mobileMenu').classList.toggle('on');
+const menu=$('#mobileMenu'),burger=$('#burger');
+const ICON_OPEN='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h16M4 12h16M4 17h10"/></svg>';
+const ICON_CLOSE='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6 6 18"/></svg>';
+function setMenu(open){
+  if(open){menu.style.setProperty('--mt',(nav.getBoundingClientRect().bottom+8)+'px')}
+  menu.classList.toggle('on',open);burger.innerHTML=open?ICON_CLOSE:ICON_OPEN;
+  burger.setAttribute('aria-expanded',open);burger.setAttribute('aria-label',open?'Close menu':'Open menu');
+}
+burger.onclick=e=>{e.stopPropagation();setMenu(!menu.classList.contains('on'))};
+document.addEventListener('click',e=>{if(menu.classList.contains('on')&&!e.target.closest('#mobileMenu'))setMenu(false)});
+addEventListener('scroll',()=>{if(menu.classList.contains('on'))setMenu(false)},{passive:true});
 
 /* ---------- ENQUIRY ---------- */
 $('#enquiry').addEventListener('submit',e=>{e.preventDefault();
@@ -1057,7 +1070,6 @@ $('#enquiry').addEventListener('submit',e=>{e.preventDefault();
 });
 
 /* ---------- SCROLL FX ---------- */
-const nav=$('header.nav');
 addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>40),{passive:true});
 const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}}),{threshold:.12});
 $$('.reveal-up').forEach(el=>io.observe(el));
