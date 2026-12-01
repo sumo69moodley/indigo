@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Indigo | Healing Crystals & Spiritual Goods in Durban</title>
+<meta name="description" content="Indigo – Wellness & Life Enhancement. Healing crystals, salt lamps, candles, incense and spiritual tools in Durban. Wisdom to nourish. Order on WhatsApp 074 554 7444.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0b1026; --night:#11183a; --navy:#1c3a5a; --indigo:#2f4fa8; --iris:#6b5bd2;
+  --lav:#cfc5ff; --gold:#e9b872; --gold2:#f6d9a6; --cream:#f7f3ee; --paper:#fffdf9;
+  --text:#1a1f36; --muted:#5d6480; --line:rgba(26,31,54,.1);
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Jost',system-ui,sans-serif;
+  --r:18px; --shadow:0 20px 50px -20px rgba(17,24,58,.35);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:var(--sans);color:var(--text);background:var(--cream);line-height:1.6;font-weight:400;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+input,select,textarea{font:inherit;color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.serif{font-family:var(--serif)}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.05;letter-spacing:-.01em}
+h2{font-size:clamp(2.1rem,4.4vw,3.4rem)}
+h2 em,h1 em{font-style:italic;font-weight:500;color:var(--iris)}
+.eyebrow{font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;font-weight:500;color:var(--indigo);display:inline-flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor;opacity:.6}
+.lede{color:var(--muted);font-size:1.08rem;max-width:560px}
+:focus-visible{outline:2px solid var(--iris);outline-offset:3px;border-radius:6px}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:500;font-size:.95rem;letter-spacing:.02em;transition:transform .25s,box-shadow .25s,background .25s,color .25s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#2a1c06;box-shadow:0 12px 30px -10px rgba(233,184,114,.7)}
+.btn-gold:hover{box-shadow:0 18px 40px -12px rgba(233,184,114,.9)}
+.btn-ghost{border:1px solid rgba(255,255,255,.4);color:#fff;backdrop-filter:blur(6px);background:rgba(255,255,255,.06)}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.btn-dark{background:var(--night);color:#fff}
+.btn-dark:hover{background:var(--indigo)}
+.btn-line{border:1px solid var(--line);background:var(--paper)}
+.btn-line:hover{border-color:var(--indigo);color:var(--indigo)}
+.btn svg{width:18px;height:18px}
+
+/* Announcement */
+.announce{background:var(--ink);color:#d9dcf2;font-size:.82rem;text-align:center;padding:9px 16px;letter-spacing:.03em}
+.announce a{color:var(--gold2);text-decoration:underline;text-underline-offset:3px}
+
+/* Header */
+header.nav{position:sticky;top:0;z-index:60;background:rgba(247,243,238,.82);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s,background .3s}
+header.nav.scrolled{border-color:var(--line);background:rgba(255,253,249,.92)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand .mark{width:44px;height:44px;border-radius:50%;background:var(--navy);display:grid;place-items:center;flex:none}
+.brand .mark svg{width:30px;height:30px}
+.brand b{font-family:var(--sans);font-weight:500;font-size:1.65rem;color:var(--indigo);letter-spacing:-.02em;line-height:1;display:block}
+.brand small{display:block;font-size:.62rem;letter-spacing:.18em;text-transform:lowercase;color:var(--muted);margin-top:3px}
+.menu{display:flex;gap:30px;font-size:.93rem}
+.menu a{position:relative;padding:6px 0;color:var(--text)}
+.menu a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--indigo);transition:width .3s}
+.menu a:hover::after{width:100%}
+.nav-actions{display:flex;align-items:center;gap:8px}
+.icon-btn{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;position:relative;transition:background .2s}
+.icon-btn:hover{background:rgba(47,79,168,.08)}
+.icon-btn svg{width:22px;height:22px}
+.cart-count{position:absolute;top:3px;right:2px;min-width:19px;height:19px;padding:0 5px;border-radius:10px;background:var(--iris);color:#fff;font-size:.7rem;display:grid;place-items:center;font-weight:600;transform:scale(0);transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
+.cart-count.on{transform:scale(1)}
+.cart-count.bump{animation:bump .45s}
+@keyframes bump{50%{transform:scale(1.45)}}
+.burger{display:none}
+.mobile-menu{display:none}
+
+/* HERO SLIDER */
+.hero{position:relative;height:min(88vh,820px);min-height:600px;overflow:hidden;background:var(--ink);color:#fff;isolation:isolate}
+.slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity 1.1s ease,visibility 1.1s}
+.slide.active{opacity:1;visibility:visible;z-index:2}
+.slide-bg{position:absolute;inset:0;transform:scale(1.12);transition:transform 7s ease-out}
+.slide.active .slide-bg{transform:scale(1)}
+.slide-bg::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 20% 80%,rgba(0,0,0,.35),transparent 60%)}
+.stars{position:absolute;inset:0;background-image:radial-gradient(1.5px 1.5px at 20% 30%,#fff9,transparent),radial-gradient(1px 1px at 70% 20%,#fff8,transparent),radial-gradient(1.2px 1.2px at 40% 70%,#fff6,transparent),radial-gradient(1px 1px at 85% 60%,#fff7,transparent),radial-gradient(1.4px 1.4px at 10% 85%,#fff5,transparent),radial-gradient(1px 1px at 55% 45%,#fff6,transparent),radial-gradient(1.3px 1.3px at 92% 88%,#fff6,transparent),radial-gradient(1px 1px at 30% 10%,#fff7,transparent);animation:twinkle 6s ease-in-out infinite alternate}
+@keyframes twinkle{to{opacity:.45}}
+.slide-in{position:relative;z-index:3;height:100%;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:40px}
+.slide-copy{max-width:600px;padding-bottom:40px}
+.slide .kicker{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold2);padding:8px 16px;border:1px solid rgba(246,217,166,.35);border-radius:999px;background:rgba(255,255,255,.04)}
+.slide .kicker i{width:6px;height:6px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px var(--gold)}
+.slide h1{font-size:clamp(3rem,7vw,6.2rem);margin:24px 0 20px;font-weight:600}
+.slide h1 em{color:var(--lav)}
+.slide p{font-size:1.12rem;color:#d7dbf0;max-width:500px;font-weight:300}
+.slide .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+.slide .reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
+.slide.active .reveal{opacity:1;transform:none}
+.slide.active .reveal:nth-child(2){transition-delay:.15s}
+.slide.active .reveal:nth-child(3){transition-delay:.3s}
+.slide.active .reveal:nth-child(4){transition-delay:.45s}
+.slide-art{position:relative;height:100%;display:grid;place-items:center}
+.art-stage{position:relative;width:min(520px,42vw);aspect-ratio:1}
+.art-stage .halo{position:absolute;inset:6%;border-radius:50%;filter:blur(40px);opacity:.75;animation:breathe 6s ease-in-out infinite}
+.art-stage .ring{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(255,255,255,.14)}
+.art-stage .ring.r2{inset:9%;border-style:dashed;border-color:rgba(255,255,255,.12);animation:spin 60s linear infinite}
+.art-stage .ring.r3{inset:-7%;border-color:rgba(255,255,255,.06)}
+.art-stage .art{position:absolute;inset:10%;animation:float 7s ease-in-out infinite;filter:drop-shadow(0 30px 40px rgba(0,0,0,.45))}
+.art-stage .art svg{width:100%;height:100%}
+.slide-art .tag{position:absolute;background:rgba(255,255,255,.1);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:12px 16px;font-size:.85rem;line-height:1.35;opacity:0;transform:translateY(16px);transition:all .8s .7s}
+.slide.active .slide-art .tag{opacity:1;transform:none}
+.slide-art .tag b{display:block;font-family:var(--serif);font-size:1.25rem;font-weight:600;color:#fff}
+.slide-art .tag span{color:#cdd2ee;font-size:.78rem}
+.tag.t1{top:16%;right:2%}.tag.t2{bottom:18%;left:2%}
+@keyframes float{50%{transform:translateY(-16px) rotate(1.2deg)}}
+@keyframes breathe{50%{transform:scale(1.08);opacity:.95}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.sparkle{position:absolute;width:6px;height:6px;border-radius:50%;background:#fff;box-shadow:0 0 10px 2px rgba(255,255,255,.7);animation:sparkle 3.5s ease-in-out infinite}
+@keyframes sparkle{0%,100%{opacity:0;transform:scale(.3)}50%{opacity:1;transform:scale(1)}}
+.hero-ui{position:absolute;z-index:10;left:0;right:0;bottom:30px}
+.hero-ui .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.dots{display:flex;gap:10px;flex-wrap:wrap}
+.dot{display:flex;flex-direction:column;gap:8px;width:140px;text-align:left;color:#b8bedf;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;padding:4px 0}
+.dot .bar{height:2px;background:rgba(255,255,255,.2);border-radius:2px;overflow:hidden}
+.dot .bar i{display:block;height:100%;width:0;background:var(--gold)}
+.dot.active{color:#fff}
+.dot.active .bar i{animation:fill var(--dur,6.5s) linear forwards}
+.hero.paused .dot.active .bar i{animation-play-state:paused}
+@keyframes fill{to{width:100%}}
+.arrows{display:flex;gap:10px}
+.arrow{width:52px;height:52px;border-radius:50%;border:1px solid rgba(255,255,255,.3);display:grid;place-items:center;color:#fff;transition:background .25s}
+.arrow:hover{background:rgba(255,255,255,.14)}
+.arrow svg{width:20px;height:20px}
+
+/* Trust strip */
+.trust{background:var(--paper);border-bottom:1px solid var(--line)}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding-top:26px;padding-bottom:26px}
+.trust div{display:flex;align-items:center;gap:14px;font-size:.92rem}
+.trust svg{width:38px;height:38px;flex:none;padding:8px;border-radius:50%;background:rgba(107,91,210,.1);color:var(--iris)}
+.trust b{display:block;font-weight:500}
+.trust span{color:var(--muted);font-size:.82rem}
+
+section{padding:110px 0}
+.sec-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:50px;flex-wrap:wrap}
+.sec-head h2{margin-top:14px}
+
+/* Categories */
+.cats{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.cat{position:relative;border-radius:var(--r);overflow:hidden;min-height:250px;padding:28px;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;isolation:isolate;cursor:pointer;transition:transform .4s}
+.cat:hover{transform:translateY(-6px)}
+.cat .cat-art{position:absolute;right:-4%;top:-2%;width:48%;z-index:-1;transition:transform .6s;filter:drop-shadow(0 20px 25px rgba(0,0,0,.35))}
+.cat:hover .cat-art{transform:scale(1.07) rotate(-3deg)}
+.cat h3{font-size:1.9rem;max-width:62%;text-shadow:0 2px 12px rgba(0,0,0,.25)}
+.cat:last-child:not(.big){grid-column:1/-1;min-height:220px}
+.cat:last-child:not(.big) .cat-art{width:21%;right:8%;top:2%}
+.cat p{font-size:.88rem;color:rgba(255,255,255,.82);max-width:210px}
+.cat .go{margin-top:14px;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;display:inline-flex;gap:8px;align-items:center;color:var(--gold2)}
+.cat.big{grid-row:span 2;min-height:520px}
+.cat.big .cat-art{width:88%;right:6%;top:6%}
+
+/* Shop */
+#shop{background:var(--paper)}
+.toolbar{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:34px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{padding:10px 18px;border-radius:999px;border:1px solid var(--line);font-size:.88rem;background:#fff;transition:all .2s}
+.chip:hover{border-color:var(--iris)}
+.chip.on{background:var(--night);color:#fff;border-color:var(--night)}
+.tools{display:flex;gap:10px}
+.search{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:0 16px;background:#fff;height:44px}
+.search svg{width:18px;height:18px;color:var(--muted)}
+.search input{border:0;outline:0;background:none;width:170px;font-size:.9rem}
+select.sort{height:44px;border:1px solid var(--line);border-radius:999px;padding:0 16px;background:#fff;font-size:.88rem}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.card{background:#fff;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .35s,box-shadow .35s;animation:cardIn .6s both}
+@keyframes cardIn{from{opacity:0;transform:translateY(20px)}}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card .thumb{position:relative;aspect-ratio:1/1;display:grid;place-items:center;overflow:hidden;cursor:pointer}
+.card .thumb svg{width:74%;height:74%;transition:transform .6s cubic-bezier(.2,.8,.2,1);filter:drop-shadow(0 18px 18px rgba(17,24,58,.25))}
+.card:hover .thumb svg{transform:scale(1.08) translateY(-4px)}
+.badge{position:absolute;top:14px;left:14px;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;padding:5px 11px;border-radius:999px;background:var(--night);color:#fff;font-weight:500}
+.badge.gold{background:var(--gold);color:#2a1c06}
+.badge.iris{background:var(--iris)}
+.quick{position:absolute;bottom:14px;left:50%;transform:translate(-50%,12px);opacity:0;transition:all .3s;background:rgba(255,255,255,.92);backdrop-filter:blur(6px);padding:8px 16px;border-radius:999px;font-size:.8rem;white-space:nowrap}
+.card:hover .quick{opacity:1;transform:translate(-50%,0)}
+.card .info{padding:18px 20px 20px;display:flex;flex-direction:column;gap:4px;flex:1}
+.card .cat-l{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.card h3{font-size:1.35rem;font-weight:600}
+.card .intent{font-size:.86rem;color:var(--muted);flex:1}
+.card .row{display:flex;align-items:center;justify-content:space-between;margin-top:12px}
+.price{font-family:var(--serif);font-size:1.45rem;font-weight:600;color:var(--night)}
+.add{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:999px;background:var(--night);color:#fff;font-size:.84rem;transition:background .2s,transform .2s}
+.add:hover{background:var(--indigo)}
+.add.done{background:#2f8a5b}
+.add svg{width:16px;height:16px}
+.empty{grid-column:1/-1;text-align:center;padding:60px;color:var(--muted)}
+
+/* Finder */
+.finder{background:radial-gradient(ellipse at 80% 20%,#3b2a7a 0,transparent 55%),radial-gradient(ellipse at 10% 90%,#1c3a5a 0,transparent 55%),var(--ink);color:#fff;overflow:hidden;position:relative}
+.finder .eyebrow{color:var(--gold2)}
+.finder .lede{color:#c6cbe6}
+.finder-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.intents{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:36px}
+.intent-btn{padding:18px 14px;border-radius:14px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);text-align:left;transition:all .25s}
+.intent-btn:hover{border-color:rgba(255,255,255,.4)}
+.intent-btn.on{background:#fff;color:var(--night);border-color:#fff}
+.intent-btn b{display:block;font-family:var(--serif);font-size:1.3rem;font-weight:600}
+.intent-btn span{font-size:.78rem;opacity:.7}
+.result{position:relative;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:28px;padding:40px;backdrop-filter:blur(10px);display:grid;grid-template-columns:200px 1fr;gap:30px;align-items:center;min-height:320px}
+.result .r-art{aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,rgba(255,255,255,.18),transparent 70%)}
+.result .r-art svg{width:85%;animation:float 6s ease-in-out infinite}
+.result h3{font-size:2.4rem;margin:6px 0 10px}
+.result p{color:#cdd2ee;font-size:.98rem}
+.result .r-ctas{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.result .fade{animation:fadeUp .6s both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}}
+.note{font-size:.78rem;color:#9ea5c9;margin-top:20px}
+
+/* Feature (kit) */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.feature-art{position:relative;border-radius:30px;aspect-ratio:1/1;background:radial-gradient(circle at 50% 45%,#efe6ff 0,#d9ccff 35%,#b6a4f2 100%);display:grid;place-items:center;overflow:hidden}
+.feature-art svg{width:78%;animation:float 7s ease-in-out infinite;filter:drop-shadow(0 30px 30px rgba(43,27,110,.35))}
+.feature-art .pill{position:absolute;background:#fff;border-radius:999px;padding:8px 14px;font-size:.8rem;box-shadow:var(--shadow);display:flex;gap:8px;align-items:center}
+.feature-art .pill i{width:10px;height:10px;border-radius:50%}
+.stones-list{list-style:none;margin:28px 0 34px;display:grid;gap:14px}
+.stones-list li{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:center;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.stones-list svg{width:44px;height:44px}
+.stones-list b{font-family:var(--serif);font-size:1.25rem;font-weight:600}
+.stones-list span{display:block;color:var(--muted);font-size:.88rem}
+
+/* About */
+.about{background:var(--paper)}
+.about-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:70px;align-items:center}
+.about-visual{position:relative;aspect-ratio:4/5;border-radius:30px;overflow:hidden;background:linear-gradient(160deg,#1c3a5a,#11183a 60%,#2b1f63)}
+.about-visual .big-spiral{position:absolute;inset:12%;opacity:.95;animation:spin 90s linear infinite}
+.about-visual .quote{position:absolute;left:28px;right:28px;bottom:28px;background:rgba(255,255,255,.1);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.2);border-radius:20px;padding:22px;color:#fff}
+.about-visual .quote b{font-family:var(--serif);font-size:1.7rem;font-weight:500;font-style:italic;line-height:1.15;display:block}
+.about-visual .quote span{font-size:.8rem;color:#c7cbe8;letter-spacing:.12em;text-transform:uppercase}
+.pillars{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:34px}
+.pillar{padding:22px;border-radius:16px;background:var(--cream);border:1px solid var(--line)}
+.pillar svg{width:30px;height:30px;color:var(--iris);margin-bottom:10px}
+.pillar b{font-family:var(--serif);font-size:1.3rem;font-weight:600;display:block}
+.pillar span{font-size:.88rem;color:var(--muted)}
+
+/* Community */
+.events{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.event{border-radius:var(--r);padding:30px;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;gap:12px;transition:transform .3s,box-shadow .3s}
+.event:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.event .e-top{display:flex;align-items:center;justify-content:space-between}
+.event .e-tag{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;padding:5px 11px;border-radius:999px;background:rgba(107,91,210,.1);color:var(--iris);font-weight:500}
+.event .e-ico{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;color:#fff}
+.event .e-ico svg{width:26px;height:26px}
+.event h3{font-size:1.65rem}
+.event p{color:var(--muted);font-size:.93rem;flex:1}
+.event a.more{font-size:.85rem;color:var(--indigo);font-weight:500;display:inline-flex;gap:6px;align-items:center}
+
+/* CTA band */
+.cta-band{padding:0 0 110px}
+.cta-box{position:relative;border-radius:34px;overflow:hidden;padding:70px;color:#fff;background:linear-gradient(120deg,#11183a 0,#2b1f63 55%,#6b5bd2 130%);display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
+.cta-box h2{color:#fff}
+.cta-box h2 em{color:var(--gold2)}
+.cta-box p{color:#cdd2ee;margin-top:14px;max-width:520px}
+.cta-box .ctas{display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end}
+.cta-box .orb{position:absolute;width:420px;height:420px;border-radius:50%;right:-120px;top:-180px;background:radial-gradient(circle,rgba(233,184,114,.35),transparent 65%)}
+
+/* Contact */
+#contact{background:var(--paper)}
+.contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:60px}
+.c-list{display:grid;gap:14px;margin-top:30px}
+.c-item{display:flex;gap:16px;align-items:center;padding:18px 20px;border-radius:16px;border:1px solid var(--line);background:#fff;transition:border-color .2s}
+a.c-item:hover{border-color:var(--iris)}
+.c-item svg{width:24px;height:24px;color:var(--iris);flex:none}
+.c-item b{display:block;font-weight:500}
+.c-item span{color:var(--muted);font-size:.88rem}
+form.enquiry{background:var(--cream);border-radius:26px;padding:38px;border:1px solid var(--line)}
+form.enquiry h3{font-size:2rem;margin-bottom:6px}
+form.enquiry > p{color:var(--muted);font-size:.92rem;margin-bottom:22px}
+.types{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.types label{cursor:pointer}
+.types input{position:absolute;opacity:0;pointer-events:none}
+.types span{display:inline-block;padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:.88rem;transition:all .2s}
+.types input:checked + span{background:var(--night);color:#fff;border-color:var(--night)}
+.types input:focus-visible + span{outline:2px solid var(--iris);outline-offset:2px}
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
+.field label{font-size:.82rem;font-weight:500}
+.field input,.field textarea,.field select{border:1px solid var(--line);border-radius:12px;padding:13px 15px;background:#fff;outline:0;transition:border-color .2s;width:100%}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--iris)}
+.field textarea{min-height:110px;resize:vertical}
+
+/* Footer */
+footer{background:var(--ink);color:#b9bfdf;padding:80px 0 30px;font-size:.9rem}
+.f-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px}
+footer .brand b{color:#fff}
+footer .brand small{color:#9aa1c7}
+footer h4{font-family:var(--sans);font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:#fff;font-weight:500;margin-bottom:16px}
+footer ul{list-style:none;display:grid;gap:10px}
+footer a:hover{color:#fff}
+.socials{display:flex;gap:10px;margin-top:20px}
+.socials a{width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.18);display:grid;place-items:center;transition:background .2s}
+.socials a:hover{background:rgba(255,255,255,.1)}
+.socials svg{width:18px;height:18px}
+.f-bottom{margin-top:60px;padding-top:24px;border-top:1px solid rgba(255,255,255,.1);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:.8rem;color:#8a91b8}
+
+/* Cart drawer */
+.scrim{position:fixed;inset:0;background:rgba(11,16,38,.5);backdrop-filter:blur(3px);opacity:0;visibility:hidden;transition:all .35s;z-index:90}
+.scrim.on{opacity:1;visibility:visible}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--paper);z-index:100;transform:translateX(100%);visibility:hidden;transition:transform .45s cubic-bezier(.2,.8,.2,1),visibility .45s;display:flex;flex-direction:column;box-shadow:-20px 0 60px rgba(0,0,0,.2)}
+.drawer.on{transform:none;visibility:visible}
+.d-head{display:flex;align-items:center;justify-content:space-between;padding:22px 24px;border-bottom:1px solid var(--line)}
+.d-head h3{font-size:1.8rem}
+.d-body{flex:1;overflow:auto;padding:10px 24px}
+.line{display:grid;grid-template-columns:72px 1fr auto;gap:14px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+.line .l-art{width:72px;height:72px;border-radius:14px;display:grid;place-items:center}
+.line .l-art svg{width:80%}
+.line b{font-family:var(--serif);font-size:1.15rem;font-weight:600;display:block;line-height:1.1}
+.line .l-price{font-size:.85rem;color:var(--muted)}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px;margin-top:6px}
+.qty button{width:30px;height:30px;font-size:1rem}
+.qty span{min-width:22px;text-align:center;font-size:.88rem}
+.remove{font-size:.75rem;color:var(--muted);text-decoration:underline;margin-top:4px}
+.d-empty{text-align:center;padding:60px 10px;color:var(--muted)}
+.d-empty svg{width:120px;margin:0 auto 16px;opacity:.9}
+.d-foot{padding:20px 24px 24px;border-top:1px solid var(--line);background:#fff}
+.total{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px}
+.total b{font-family:var(--serif);font-size:1.8rem}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+.opts label{cursor:pointer}
+.opts input{position:absolute;opacity:0}
+.opts span{display:block;padding:10px 12px;border:1px solid var(--line);border-radius:12px;font-size:.82rem;line-height:1.3}
+.opts span small{display:block;color:var(--muted);font-size:.72rem}
+.opts input:checked + span{border-color:var(--iris);background:rgba(107,91,210,.07)}
+.d-foot input.cname{width:100%;border:1px solid var(--line);border-radius:12px;padding:11px 14px;margin-bottom:12px;outline:0}
+.d-foot .btn{width:100%;justify-content:center}
+.d-foot .fine{font-size:.75rem;color:var(--muted);text-align:center;margin-top:10px}
+
+/* Modal */
+.modal{position:fixed;inset:0;z-index:110;display:grid;place-items:center;padding:20px;opacity:0;visibility:hidden;transition:all .3s}
+.modal.on{opacity:1;visibility:visible}
+.m-backdrop{position:absolute;inset:0;background:rgba(11,16,38,.55);backdrop-filter:blur(3px)}
+.modal-box{background:var(--paper);border-radius:28px;max-width:900px;width:100%;display:grid;grid-template-columns:1fr 1fr;overflow:hidden;transform:translateY(20px) scale(.98);transition:transform .4s;max-height:90vh;position:relative}
+.modal.on .modal-box{transform:none}
+.m-art{display:grid;place-items:center;min-height:360px}
+.m-art svg{width:72%;animation:float 6s ease-in-out infinite;filter:drop-shadow(0 25px 25px rgba(17,24,58,.3))}
+.m-info{padding:44px 40px;overflow:auto}
+.m-info h3{font-size:2.4rem;margin:8px 0 6px}
+.m-info .price{font-size:1.9rem}
+.m-info p{color:var(--muted);margin:16px 0}
+.m-info ul{list-style:none;display:grid;gap:8px;margin:0 0 24px;font-size:.92rem}
+.m-info li{display:flex;gap:10px;align-items:flex-start}
+.m-info li::before{content:"✦";color:var(--iris)}
+.m-close{position:absolute;top:14px;right:14px;z-index:2;background:#fff;box-shadow:0 4px 14px rgba(0,0,0,.1)}
+.m-actions{display:flex;gap:10px;flex-wrap:wrap}
+
+/* toast + float WA */
+.toast{visibility:hidden;position:fixed;left:50%;bottom:28px;transform:translate(-50%,120px);background:var(--night);color:#fff;padding:14px 22px;border-radius:999px;z-index:120;display:flex;gap:12px;align-items:center;font-size:.9rem;transition:transform .45s cubic-bezier(.3,1.4,.5,1);box-shadow:var(--shadow);white-space:nowrap}
+.toast.on{transform:translate(-50%,0);visibility:visible}
+.toast button{color:var(--gold2);text-decoration:underline}
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:80;width:60px;height:60px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 14px 30px -8px rgba(37,211,102,.7);transition:transform .25s}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:30px;height:30px}
+.wa-float::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25D366;animation:pulse 2.4s infinite}
+@keyframes pulse{to{transform:scale(1.6);opacity:0}}
+
+/* candle/incense animations */
+.flame{transform-origin:50% 100%;animation:flick 1.6s ease-in-out infinite}
+@keyframes flick{25%{transform:scale(1.05,.95) skewX(2deg)}50%{transform:scale(.95,1.06) skewX(-2deg)}75%{transform:scale(1.03,.98)}}
+.smoke{stroke-dasharray:6 10;animation:smoke 4s linear infinite}
+@keyframes smoke{to{stroke-dashoffset:-80}}
+.glow{animation:breathe 4s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+
+.reveal-up{opacity:0;transform:translateY(40px);transition:opacity 1s ease,transform 1s cubic-bezier(.2,.8,.2,1)}
+.reveal-up.in{opacity:1;transform:none}
+
+/* Responsive */
+@media (max-width:1080px){
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .menu{gap:20px}
+  .f-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:900px){
+  .menu{display:none}
+  .burger{display:grid}
+  .mobile-menu{display:block;position:fixed;inset:0;z-index:95;background:var(--ink);color:#fff;padding:100px 30px 30px;transform:translateY(-100%);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+  .mobile-menu.on{transform:none}
+  .mobile-menu a{display:block;font-family:var(--serif);font-size:2.4rem;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+  .mobile-menu .btn{margin-top:30px;font-family:var(--sans);font-size:1rem;border:0}
+  .hero{height:auto;min-height:0}
+  .slide{position:absolute}
+  .slide.active{position:relative}
+  .slide-in{grid-template-columns:1fr;gap:0;padding-top:30px;padding-bottom:120px}
+  .slide-art{order:-1;height:auto}
+  .art-stage{width:min(300px,72vw)}
+  .slide-art .tag{display:none}
+  .slide-copy{padding-bottom:0;text-align:left}
+  .dot{width:auto;flex:1;min-width:40px}
+  .dot em{display:none}
+  .hero-ui .wrap{gap:14px}
+  .dots{flex:1;flex-wrap:nowrap}
+  .trust .wrap{grid-template-columns:1fr 1fr}
+  .cats{grid-template-columns:1fr 1fr}
+  .cat.big{grid-row:auto;grid-column:span 2;min-height:300px}
+  .cat:last-child:not(.big){grid-column:span 2}
+  .cat:last-child:not(.big) .cat-art{width:40%;top:-4%}
+  .cat.big .cat-art{width:52%;right:0;top:0}
+  .finder-grid,.feature,.about-grid,.contact-grid{grid-template-columns:1fr;gap:40px}
+  .events{grid-template-columns:1fr}
+  .cta-box{grid-template-columns:1fr;padding:44px 30px}
+  .cta-box .ctas{justify-content:flex-start}
+  .modal-box{grid-template-columns:1fr}
+  .m-art{min-height:220px}
+  .m-info{padding:28px}
+  section{padding:80px 0}
+}
+@media (max-width:640px){
+  .wrap{padding-left:16px;padding-right:16px}
+  .cat:last-child:not(.big){grid-column:auto}
+  .cat:last-child:not(.big) .cat-art,.cat.big .cat-art{width:48%;top:-2%;right:-4%}
+  .wa-float{width:52px;height:52px;right:16px;bottom:16px}
+  .grid{grid-template-columns:1fr 1fr;gap:12px}
+  .card .info{padding:14px}
+  .card h3{font-size:1.12rem}
+  .card .intent{display:none}
+  .card .row{flex-direction:column;align-items:stretch;gap:8px}
+  .add{justify-content:center}
+  .price{font-size:1.25rem}
+  .trust .wrap{grid-template-columns:1fr;gap:14px}
+  .cats{grid-template-columns:1fr}
+  .cat.big{grid-column:auto}
+  .cat{min-height:200px}
+  .intents{grid-template-columns:1fr 1fr}
+  .result{grid-template-columns:1fr;padding:28px;text-align:left}
+  .result .r-art{width:150px}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .tools{width:100%}
+  .search{flex:1}
+  .search input{width:100%}
+  .chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;width:100%;max-width:calc(100vw - 32px);min-width:0}
+  .chip{flex:none}
+  .pillars{grid-template-columns:1fr}
+  .f-grid{grid-template-columns:1fr}
+  .slide h1{font-size:2.8rem}
+  .slide p{font-size:1rem}
+  .btn{padding:13px 20px}
+  .arrows{display:none}
+  form.enquiry{padding:26px}
+  .nav-in{height:66px}
+  .brand b{font-size:1.4rem}
+  .brand .mark{width:38px;height:38px}
+  .announce{font-size:.74rem}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="announce">✦ Festive season: find Indigo at the <b>Just Be Lekker Market, Uvongo</b> · Order anytime on <a href="https://wa.me/27745547444" target="_blank" rel="noopener">WhatsApp 074 554 7444</a></div>
+
+<header class="nav" id="top">
+  <div class="wrap nav-in">
+    <a href="#top" class="brand" aria-label="Indigo home">
+      <span class="mark" data-spiral="#fff"></span>
+      <span><b>indigo</b><small>wisdom to nourish</small></span>
+    </a>
+    <nav class="menu" aria-label="Main">
+      <a href="#shop">Shop</a>
+      <a href="#collections">Collections</a>
+      <a href="#finder">Stone finder</a>
+      <a href="#about">About</a>
+      <a href="#community">Community</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="icon-btn" href="#shop" aria-label="Search the shop" data-focus-search>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </a>
+      <button class="icon-btn" id="openCart" aria-label="Open cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="icon-btn burger" id="burger" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#shop">Shop</a><a href="#collections">Collections</a><a href="#finder">Stone finder</a><a href="#about">About</a><a href="#community">Community</a><a href="#contact">Contact</a>
+  <a class="btn btn-gold" href="https://wa.me/27745547444" target="_blank" rel="noopener">Chat on WhatsApp</a>
+</div>
+
+<!-- HERO SLIDER -->
+<section class="hero" id="hero" aria-roledescription="carousel" aria-label="Featured" style="padding:0">
+  <div id="slides"></div>
+  <div class="hero-ui">
+    <div class="wrap">
+      <div class="dots" id="dots" role="tablist"></div>
+      <div class="arrows">
+        <button class="arrow" id="prev" aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button class="arrow" id="next" aria-label="Next slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="trust">
+  <div class="wrap">
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3 4 9l8 12 8-12-8-6Z"/><path d="M4 9h16M12 3v18"/></svg><p><b>Hand-picked pieces</b><span>Chosen one at a time</span></p></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19l-4 1Z"/></svg><p><b>Order on WhatsApp</b><span>074 554 7444</span></p></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 16V7h11v9M14 10h4l3 3v3h-7"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg><p><b>Curbside pickup</b><span>Morningside &amp; Umhlanga</span></p></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 12v8H4v-8M2 7h20v5H2zM12 22V7M12 7S10 2 7 3.5 9 7 12 7Zm0 0s2-5 5-3.5S15 7 12 7Z"/></svg><p><b>Thoughtful gifting</b><span>Kits, sets &amp; organza pouches</span></p></div>
+  </div>
+</div>
+
+<!-- COLLECTIONS -->
+<section id="collections">
+  <div class="wrap">
+    <div class="sec-head reveal-up">
+      <div><span class="eyebrow">Shop by collection</span><h2>Tools for ritual, <em>reflection</em><br>&amp; everyday calm.</h2></div>
+      <p class="lede">Raw, polished and palm stones, crystal jewellery, candles, incense and spiritual tools — from pocket pieces to display clusters.</p>
+    </div>
+    <div class="cats" id="cats"></div>
+  </div>
+</section>
+
+<!-- SHOP -->
+<section id="shop">
+  <div class="wrap">
+    <div class="sec-head reveal-up">
+      <div><span class="eyebrow">The Indigo store</span><h2>Shop <em>online.</em></h2></div>
+      <p class="lede">Add pieces to your cart and send your order straight to us on WhatsApp. Stock is small-batch and changes often — we'll confirm availability with you.</p>
+    </div>
+    <div class="toolbar">
+      <div class="chips" id="chips" role="tablist" aria-label="Filter by category"></div>
+      <div class="tools">
+        <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Search stones, kits…" aria-label="Search products"></label>
+        <select class="sort" id="sort" aria-label="Sort products"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="az">A – Z</option></select>
+      </div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<!-- FEATURE: CAR KIT -->
+<section>
+  <div class="wrap feature">
+    <div class="feature-art reveal-up" id="kitArt"></div>
+    <div class="reveal-up">
+      <span class="eyebrow">Featured kit</span>
+      <h2>Drive with confidence <em>&amp; purity.</em></h2>
+      <p class="lede" style="margin-top:16px">Make every journey feel a little more grounded. Our Car Protection Crystal Kit brings together five stones traditionally associated with positive energy, calm, confidence and protection — a thoughtful companion for your travels.</p>
+      <ul class="stones-list" id="kitStones"></ul>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <button class="btn btn-dark" data-add="car-kit">Add to cart — R295</button>
+        <a class="btn btn-line" href="https://wa.me/27745547444?text=Hi%20Indigo!%20I'd%20like%20to%20know%20more%20about%20the%20Car%20Protection%20Crystal%20Kit." target="_blank" rel="noopener">Ask on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINDER -->
+<section class="finder" id="finder">
+  <div class="wrap finder-grid">
+    <div class="reveal-up">
+      <span class="eyebrow">Which stone, and why</span>
+      <h2 style="color:#fff;margin-top:14px">Find your <em style="color:var(--lav)">stone.</em></h2>
+      <p class="lede" style="margin-top:16px">Choose what you'd like to call in. We'll match you with the stone traditionally linked to that intention — then chat to us if you'd like a personal recommendation.</p>
+      <div class="intents" id="intents"></div>
+    </div>
+    <div class="result reveal-up" id="result"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="reveal-up">
+      <span class="eyebrow">About Indigo</span>
+      <h2 style="margin-top:14px">Wellness &amp; life <em>enhancement.</em></h2>
+      <p class="lede" style="margin-top:18px">Indigo is a safe and supportive space where we provide coping tools and strategies. Our shop brings together healing crystals, candles, incense and spiritual tools — each one chosen with care, one piece at a time.</p>
+      <p class="lede" style="margin-top:14px">Based in Durban, we serve Morningside and Umhlanga Rocks with curbside pickup, and you can always reach us on WhatsApp to ask about a stone, a gift or what's in stock.</p>
+      <div class="pillars">
+        <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10Z"/></svg><b>A safe space</b><span>Supportive, personal and judgement-free.</span></div>
+        <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3 4 9l8 12 8-12-8-6Z"/></svg><b>Chosen with care</b><span>Small-batch stock, hand-selected.</span></div>
+        <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 19V5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2Zm0 0a2 2 0 0 0 2 2h12"/></svg><b>Coping tools</b><span>Rituals, journals and strategies for daily life.</span></div>
+        <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20a6 6 0 0 1 12 0M14 20a4 4 0 0 1 7-2.6"/></svg><b>Community</b><span>Talks, markets and conversations that matter.</span></div>
+      </div>
+    </div>
+    <div class="about-visual reveal-up">
+      <div class="big-spiral" data-spiral="rgba(255,255,255,.9)" data-turns="5"></div>
+      <div class="quote"><b>“Wisdom to nourish.”</b><span>The Indigo promise</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- COMMUNITY -->
+<section id="community">
+  <div class="wrap">
+    <div class="sec-head reveal-up">
+      <div><span class="eyebrow">Community &amp; events</span><h2>More than <em>a shop.</em></h2></div>
+      <p class="lede">From festive markets to meaningful conversations — here's where you'll find Indigo.</p>
+    </div>
+    <div class="events">
+      <article class="event reveal-up">
+        <div class="e-top"><span class="e-ico" style="background:linear-gradient(135deg,#f39ab5,#e66a8f)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 10h18l-2-6H5l-2 6Zm1 0v10h16V10M9 20v-5h6v5"/></svg></span><span class="e-tag">Festive market</span></div>
+        <h3>Just Be Lekker Market, Uvongo</h3>
+        <p>Indigo is heading to the South Coast! Join us for a wonderful festive market experience and discover a selection of our products in person.</p>
+        <a class="more" href="https://www.facebook.com/Indigo031/" target="_blank" rel="noopener">Dates &amp; details on Facebook →</a>
+      </article>
+      <article class="event reveal-up">
+        <div class="e-top"><span class="e-ico" style="background:linear-gradient(135deg,#2f4fa8,#11183a)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16v10H9l-5 4V5Z"/></svg></span><span class="e-tag">Talks</span></div>
+        <h3>#ConversationsForMen</h3>
+        <p>We're proud to support renowned Indigo Associate Dr Rama Naidu as he facilitates honest, supportive conversations for men.</p>
+        <a class="more" href="https://wa.me/27745547444?text=Hi%20Indigo!%20Please%20send%20me%20details%20about%20the%20next%20Conversations%20for%20Men." target="_blank" rel="noopener">Ask about the next session →</a>
+      </article>
+      <article class="event reveal-up">
+        <div class="e-top"><span class="e-ico" style="background:linear-gradient(135deg,#e9b872,#b9741c)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span class="e-tag">Stockist</span></div>
+        <h3>Find us at U6 Home Treats</h3>
+        <p>A selection of Indigo products is also available at U6 Home Treats — perfect for picking up a little gift while you're out.</p>
+        <a class="more" href="https://wa.me/27745547444?text=Hi%20Indigo!%20Where%20can%20I%20find%20your%20products%20at%20U6%20Home%20Treats%3F" target="_blank" rel="noopener">Get directions →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="cta-band">
+  <div class="wrap">
+    <div class="cta-box reveal-up">
+      <div class="orb"></div>
+      <div>
+        <h2>Not sure which stone? <em>Just ask.</em></h2>
+        <p>Tell us what you're going through or who you're shopping for, and we'll help you choose — personally, on WhatsApp.</p>
+      </div>
+      <div class="ctas">
+        <a class="btn btn-gold" href="https://wa.me/27745547444?text=Hi%20Indigo!%20Can%20you%20help%20me%20choose%20a%20stone%3F" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>Chat on WhatsApp</a>
+        <a class="btn btn-ghost" href="#finder">Try the stone finder</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap contact-grid">
+    <div class="reveal-up">
+      <span class="eyebrow">Get in touch</span>
+      <h2 style="margin-top:14px">We'd love to <em>hear from you.</em></h2>
+      <p class="lede" style="margin-top:16px">Ask about a stone, a gift or what's in stock. Messages go straight to our WhatsApp.</p>
+      <div class="c-list">
+        <a class="c-item" href="https://wa.me/27745547444" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19l-4 1Z"/></svg><p><b>WhatsApp &amp; calls</b><span>074 554 7444</span></p></a>
+        <a class="c-item" href="mailto:info@indigo.durban"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><p><b>Email</b><span>info@indigo.durban</span></p></a>
+        <div class="c-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg><p><b>Durban, KwaZulu-Natal</b><span>Serving Morningside &amp; Umhlanga Rocks · Curbside pickup</span></p></div>
+        <a class="c-item" href="https://www.instagram.com/indigo_durban/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg><p><b>Instagram</b><span>@indigo_durban</span></p></a>
+      </div>
+    </div>
+    <form class="enquiry reveal-up" id="enquiry">
+      <h3>Send us a message</h3>
+      <p>We'll reply on WhatsApp as soon as we can.</p>
+      <div class="types">
+        <label><input type="radio" name="type" value="a stone" checked><span>A stone</span></label>
+        <label><input type="radio" name="type" value="a gift"><span>A gift</span></label>
+        <label><input type="radio" name="type" value="stock"><span>Stock</span></label>
+        <label><input type="radio" name="type" value="an event"><span>An event</span></label>
+        <label><input type="radio" name="type" value="something else"><span>Something else</span></label>
+      </div>
+      <div class="field"><label for="ename">Your name</label><input id="ename" required placeholder="e.g. Thandi"></div>
+      <div class="field"><label for="emsg">Message</label><textarea id="emsg" required placeholder="Tell us what you're looking for…"></textarea></div>
+      <button class="btn btn-dark" type="submit" style="width:100%;justify-content:center">Send via WhatsApp →</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <a href="#top" class="brand"><span class="mark" data-spiral="#fff" style="background:#2f4fa8"></span><span><b>indigo</b><small>wisdom to nourish</small></span></a>
+        <p style="margin-top:18px;max-width:320px">Healing crystals, candles, incense and spiritual tools in Durban. A safe and supportive space for wellness and life enhancement.</p>
+        <div class="socials">
+          <a href="https://www.facebook.com/Indigo031/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v8h4v-8h3l1-4h-4V8Z"/></svg></a>
+          <a href="https://www.instagram.com/indigo_durban/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
+          <a href="https://wa.me/27745547444" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19l-4 1Z"/></svg></a>
+        </div>
+      </div>
+      <div><h4>Shop</h4><ul id="footCats"></ul></div>
+      <div><h4>Explore</h4><ul><li><a href="#finder">Stone finder</a></li><li><a href="#about">About Indigo</a></li><li><a href="#community">Community &amp; events</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="https://wa.me/27745547444" target="_blank" rel="noopener">074 554 7444</a></li><li><a href="mailto:info@indigo.durban">info@indigo.durban</a></li><li>Durban · Morningside · Umhlanga</li><li>Curbside pickup available</li></ul></div>
+    </div>
+    <div class="f-bottom">
+      <span>© <span id="yr"></span> Indigo – Wellness &amp; Life Enhancement. All rights reserved.</span>
+      <span>Crystals are used for ritual and reflection, not as medical treatment.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Cart drawer -->
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Your cart" aria-hidden="true">
+  <div class="d-head"><h3>Your cart</h3><button class="icon-btn" id="closeCart" aria-label="Close cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="d-body" id="cartBody"></div>
+  <div class="d-foot" id="cartFoot">
+    <div class="total"><span>Subtotal</span><b id="subtotal">R0</b></div>
+    <div class="opts">
+      <label><input type="radio" name="ship" value="Curbside pickup (Durban)" checked><span>Curbside pickup<small>Morningside / Umhlanga</small></span></label>
+      <label><input type="radio" name="ship" value="Delivery (please quote)"><span>Delivery<small>We'll quote on WhatsApp</small></span></label>
+    </div>
+    <input class="cname" id="cname" placeholder="Your name (optional)" aria-label="Your name">
+    <button class="btn btn-gold" id="checkout"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg>Checkout on WhatsApp</button>
+    <p class="fine">Your order opens in WhatsApp. We'll confirm stock, payment and collection with you.</p>
+  </div>
+</aside>
+
+<!-- Quick view modal -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-hidden="true">
+  <div class="m-backdrop" data-close></div>
+  <div class="modal-box" id="modalBox"></div>
+</div>
+
+<div class="toast" id="toast"></div>
+<a class="wa-float" href="https://wa.me/27745547444" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+
+<script>
+(function(){
+const WA = '27745547444';
+const $ = (s,el=document)=>el.querySelector(s);
+const $$ = (s,el=document)=>[...el.querySelectorAll(s)];
+const R = n => 'R' + n.toLocaleString('en-ZA');
+
+/* ---------- SVG ART LIBRARY ---------- */
+let U = 0;
+const PAL = {
+  amethyst:{l:'#efe4ff',m:'#9b6ee8',d:'#43238a'},
+  quartz:{l:'#ffffff',m:'#e3ecf8',d:'#9db0cf'},
+  rose:{l:'#ffe6ee',m:'#f2a3bd',d:'#b85a80'},
+  citrine:{l:'#fff3c9',m:'#f2bf48',d:'#a8661a'},
+  obsidian:{l:'#7a8098',m:'#24283c',d:'#07080e'},
+  hematite:{l:'#dfe2ea',m:'#5c6072',d:'#181a22'},
+  lapis:{l:'#a9bdff',m:'#2f4fbf',d:'#121c55'},
+  jade:{l:'#d8f6e2',m:'#5cbc86',d:'#1f6844'},
+  carnelian:{l:'#ffd6b8',m:'#e2703a',d:'#8a2f10'},
+  ruby:{l:'#ffc0c0',m:'#d0384a',d:'#701020'},
+  sky:{l:'#e0f4ff',m:'#7cc4ec',d:'#2a7aa8'},
+  tiger:{l:'#fbdc9e',m:'#bb7c2f',d:'#56320e'},
+  salt:{l:'#fff0d8',m:'#f7a463',d:'#b64626'}
+};
+function defs(id,c){
+  return `<linearGradient id="${id}l" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c.l}"/><stop offset="1" stop-color="${c.m}"/></linearGradient>
+  <linearGradient id="${id}r" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c.m}"/><stop offset="1" stop-color="${c.d}"/></linearGradient>
+  <radialGradient id="${id}p" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="${c.l}"/><stop offset=".45" stop-color="${c.m}"/><stop offset="1" stop-color="${c.d}"/></radialGradient>`;
+}
+function point(id,c,x,y,s,r){
+  return `<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})">
+    <polygon points="0,-150 -28,-100 -28,0 0,12" fill="url(#${id}l)"/>
+    <polygon points="0,-150 28,-100 28,0 0,12" fill="url(#${id}r)"/>
+    <polygon points="0,-150 -12,-104 0,-94 12,-104" fill="${c.l}" opacity=".75"/>
+    <polygon points="0,-94 -12,-104 -28,-100 -28,-60 0,-40" fill="#fff" opacity=".12"/>
+    <line x1="-18" y1="-92" x2="-18" y2="-10" stroke="#fff" stroke-width="3" opacity=".35" stroke-linecap="round"/>
+  </g>`;
+}
+function pebble(id,cx,cy,rx,ry,rot=0){
+  return `<g transform="rotate(${rot} ${cx} ${cy})"><ellipse cx="${cx}" cy="${cy+ry*.85}" rx="${rx*.9}" ry="${ry*.25}" fill="#000" opacity=".18"/>
+  <path d="M${cx-rx} ${cy} C${cx-rx} ${cy-ry*1.1} ${cx+rx*.9} ${cy-ry*1.15} ${cx+rx} ${cy-ry*.1} C${cx+rx*1.05} ${cy+ry*.9} ${cx-rx*.8} ${cy+ry*1.05} ${cx-rx} ${cy} Z" fill="url(#${id}p)"/>
+  <ellipse cx="${cx-rx*.35}" cy="${cy-ry*.45}" rx="${rx*.3}" ry="${ry*.16}" fill="#fff" opacity=".55" transform="rotate(-20 ${cx-rx*.35} ${cy-ry*.45})"/></g>`;
+}
+const shadow = (y=182,w=62)=>`<ellipse cx="100" cy="${y}" rx="${w}" ry="8" fill="#000" opacity=".16"/>`;
+function svg(inner,d=''){return `<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>${d}</defs>${inner}</svg>`}
+
+const ART = {
+  point(o){const id='a'+(++U),c=PAL[o.c||'quartz'];return svg(shadow(184,50)+point(id,c,100,178,1,0)+point(id,c,66,182,.55,-20)+point(id,c,134,183,.45,18),defs(id,c))},
+  cluster(o){const id='a'+(++U),c=PAL[o.c||'amethyst'];
+    const pts=[[60,170,.55,-32],[140,170,.55,30],[78,168,.75,-16],[122,168,.72,15],[100,170,.95,0],[88,176,.5,-6],[115,178,.45,8]];
+    return svg(shadow(182,74)+`<path d="M30 176 Q100 150 170 176 Q150 192 100 192 Q50 192 30 176Z" fill="${c.d}"/>`+pts.map(p=>point(id,c,...p)).join(''),defs(id,c))},
+  pebble(o){const id='a'+(++U),c=PAL[o.c];return svg(pebble(id,100,112,62,48,o.rot||-8),defs(id,c))},
+  palm(o){const id='a'+(++U),c=PAL[o.c];return svg(pebble(id,100,108,66,54,-14)+`<ellipse cx="108" cy="112" rx="22" ry="14" fill="${c.d}" opacity=".18"/>`,defs(id,c))},
+  set(o){const cols=['ruby','carnelian','citrine','jade','sky','lapis','amethyst'];let d='',g='';
+    cols.forEach((k,i)=>{const id='a'+(++U);d+=defs(id,PAL[k]);const a=Math.PI*(1-i/6);const x=100+70*Math.cos(a),y=130-46*Math.sin(a);g+=pebble(id,x,y,17,13,(i*23)%40-20)});
+    return svg(g,d)},
+  bracelet(o){const id='a'+(++U),c=PAL[o.c||'hematite'];let beads=[];const n=20;
+    for(let i=0;i<n;i++){const t=i/n*Math.PI*2;beads.push({x:100+64*Math.cos(t),y:110+34*Math.sin(t),z:Math.sin(t)})}
+    beads.sort((a,b)=>a.z-b.z);
+    const b=beads.map(p=>{const r=9.5+p.z*2;return `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${r.toFixed(1)}" fill="url(#${id}p)"/><circle cx="${(p.x-r*.35).toFixed(1)}" cy="${(p.y-r*.4).toFixed(1)}" r="${(r*.28).toFixed(1)}" fill="#fff" opacity=".7"/>`}).join('');
+    return svg(`<ellipse cx="100" cy="158" rx="70" ry="10" fill="#000" opacity=".15"/>`+b,defs(id,c))},
+  lamp(o){const id='a'+(++U);return svg(`<defs>
+     <radialGradient id="${id}g"><stop offset="0" stop-color="#ffb46b" stop-opacity=".9"/><stop offset="1" stop-color="#ff7a3d" stop-opacity="0"/></radialGradient>
+     <radialGradient id="${id}s" cx=".5" cy=".6" r=".65"><stop offset="0" stop-color="#fff4dd"/><stop offset=".35" stop-color="#ffc07e"/><stop offset=".75" stop-color="#ee7b45"/><stop offset="1" stop-color="#a8391f"/></radialGradient>
+     <linearGradient id="${id}w" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#9a6a40"/><stop offset="1" stop-color="#4f3018"/></linearGradient></defs>
+     <circle class="glow" cx="100" cy="100" r="95" fill="url(#${id}g)"/>
+     <path d="M66 162 C52 132 56 98 72 72 C84 50 94 30 108 34 C124 38 132 60 140 84 C150 114 152 142 136 164 Z" fill="url(#${id}s)"/>
+     <path d="M84 70 L96 90 M118 60 l-6 22 M90 120 l14 8 M120 118 l8 16 M76 140 l12 -4" stroke="#fff" stroke-width="2.5" opacity=".35" stroke-linecap="round"/>
+     <ellipse cx="100" cy="186" rx="52" ry="6" fill="#000" opacity=".2"/>
+     <rect x="56" y="160" width="88" height="24" rx="5" fill="url(#${id}w)"/><ellipse cx="100" cy="161" rx="44" ry="5" fill="#b58556"/>`)},
+  kit(o){const ks=['quartz','amethyst','obsidian','citrine','hematite'];let d='',g='';
+    const pos=[[62,166,18,14],[92,172,20,15],[122,168,19,14],[146,160,15,12],[78,150,15,11]];
+    ks.forEach((k,i)=>{const id='a'+(++U);d+=defs(id,PAL[k]);g+=pebble(id,...pos[i],i*15-20)});
+    const pid='a'+(++U);d+=defs(pid,PAL.quartz);
+    return svg(`<ellipse cx="100" cy="186" rx="76" ry="8" fill="#000" opacity=".15"/>
+      <path d="M58 70 Q100 58 142 70 L158 150 Q100 170 42 150 Z" fill="#8f7bf0" opacity=".42"/>
+      <path d="M58 70 Q100 58 142 70 L158 150 Q100 170 42 150 Z" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.5"/>
+      <path d="M70 80 L60 150 M88 76 L84 156 M112 76 L116 156 M130 80 L140 150" stroke="#fff" stroke-opacity=".22" stroke-width="2"/>
+      <path d="M56 70 Q100 46 144 70" fill="none" stroke="#5b46c8" stroke-width="5" stroke-linecap="round"/>
+      <path d="M100 58 q-18 -22 -30 -8 q12 10 30 8 q18 -22 30 -8 q-12 10 -30 8" fill="#6a55d6"/>
+      <path d="M100 60 l-10 28 M100 60 l8 30" stroke="#6a55d6" stroke-width="3" stroke-linecap="round"/>`+point(pid,PAL.quartz,40,162,.35,-25)+g,d)},
+  candle(o){const id='a'+(++U);const wax=o.wax||'#f6eee2',band=o.band||'#1c3a5a';return svg(`<defs><radialGradient id="${id}f" cx=".5" cy=".7"><stop offset="0" stop-color="#fff7d0"/><stop offset=".5" stop-color="#ffc24d"/><stop offset="1" stop-color="#ff7a1a"/></radialGradient>
+      <radialGradient id="${id}h"><stop offset="0" stop-color="#ffcf7a" stop-opacity=".7"/><stop offset="1" stop-color="#ffcf7a" stop-opacity="0"/></radialGradient>
+      <linearGradient id="${id}j" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".3" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity=".25"/></linearGradient></defs>
+      <circle class="glow" cx="100" cy="62" r="50" fill="url(#${id}h)"/>
+      ${shadow(184,50)}
+      <rect x="58" y="82" width="84" height="100" rx="14" fill="${wax}"/>
+      <ellipse cx="100" cy="88" rx="40" ry="7" fill="#fff" opacity=".7"/>
+      <rect x="58" y="120" width="84" height="34" fill="${band}"/>
+      <text x="100" y="142" text-anchor="middle" font-family="Jost,sans-serif" font-size="14" fill="#fff" letter-spacing="1">indigo</text>
+      <rect x="58" y="82" width="84" height="100" rx="14" fill="url(#${id}j)"/>
+      <line x1="100" y1="88" x2="100" y2="74" stroke="#3a2a1a" stroke-width="2"/>
+      <path class="flame" d="M100 38 C110 52 112 64 100 74 C88 64 90 52 100 38Z" fill="url(#${id}f)"/>`)},
+  incense(o){return svg(`${shadow(178,64)}
+      <path d="M38 166 Q100 186 162 166 L156 158 Q100 174 44 158 Z" fill="#2b2f45"/>
+      <ellipse cx="100" cy="160" rx="58" ry="10" fill="#3b405c"/>
+      <circle cx="100" cy="160" r="5" fill="#c9a36a"/>
+      <line x1="100" y1="160" x2="72" y2="58" stroke="#7a4a2a" stroke-width="3" stroke-linecap="round"/>
+      <line x1="100" y1="160" x2="100" y2="50" stroke="#6b3f22" stroke-width="3" stroke-linecap="round"/>
+      <line x1="100" y1="160" x2="128" y2="60" stroke="#7a4a2a" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="72" cy="58" r="3" fill="#ff7a3d"/><circle cx="100" cy="50" r="3" fill="#ff7a3d"/><circle cx="128" cy="60" r="3" fill="#ff7a3d"/>
+      <path class="smoke" d="M72 56 C60 40 84 30 70 12" fill="none" stroke="#c9cbe0" stroke-width="2.5" stroke-linecap="round"/>
+      <path class="smoke" d="M100 48 C112 32 88 22 102 4" fill="none" stroke="#c9cbe0" stroke-width="2.5" stroke-linecap="round" style="animation-delay:-1.3s"/>
+      <path class="smoke" d="M128 58 C140 42 118 32 132 14" fill="none" stroke="#c9cbe0" stroke-width="2.5" stroke-linecap="round" style="animation-delay:-2.6s"/>`)},
+  deck(o){const id='a'+(++U);const card=(r,x)=>`<g transform="rotate(${r} 100 175)"><rect x="${x}" y="48" width="74" height="112" rx="8" fill="url(#${id}c)" stroke="#e9b872" stroke-width="2"/><rect x="${x+7}" y="55" width="60" height="98" rx="5" fill="none" stroke="#e9b872" stroke-opacity=".6"/><g transform="translate(${x+37} 104)">${spiralPath(0,0,20,3,'#e9b872',1.8)}</g><circle cx="${x+37}" cy="70" r="2.5" fill="#e9b872"/><circle cx="${x+37}" cy="138" r="2.5" fill="#e9b872"/></g>`;
+    return svg(shadow(180,64)+card(-16,63)+card(0,63)+card(16,63),`<linearGradient id="${id}c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f4fa8"/><stop offset="1" stop-color="#11183a"/></linearGradient>`)},
+  journal(o){const id='a'+(++U);return svg(`${shadow(182,56)}
+      <rect x="54" y="36" width="96" height="140" rx="6" fill="#efe7da"/>
+      <rect x="50" y="32" width="96" height="140" rx="8" fill="url(#${id}b)"/>
+      <rect x="128" y="32" width="6" height="140" fill="#e9b872" opacity=".9"/>
+      <g transform="translate(92 90)">${spiralPath(0,0,24,3.2,'#e9b872',2)}</g>
+      <text x="92" y="146" text-anchor="middle" font-family="Cormorant Garamond,serif" font-style="italic" font-size="14" fill="#f6d9a6">reflect</text>
+      <path d="M90 172 l0 18 l6 -6 l6 6 l0 -18" fill="#6b5bd2"/>`,`<linearGradient id="${id}b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a2c86"/><stop offset="1" stop-color="#11183a"/></linearGradient>`)},
+  pendant(o){const id='a'+(++U),c=PAL[o.c||'citrine'];return svg(`<path d="M44 10 Q60 96 100 110 Q140 96 156 10" fill="none" stroke="#d8b46a" stroke-width="2.5" stroke-dasharray="3 3"/>
+      <rect x="95" y="106" width="10" height="12" rx="3" fill="#d8b46a"/>
+      <polygon points="100,116 82,128 82,160 100,186" fill="url(#${id}l)"/>
+      <polygon points="100,116 118,128 118,160 100,186" fill="url(#${id}r)"/>
+      <polygon points="100,116 92,128 100,134 108,128" fill="${c.l}" opacity=".8"/>
+      <line x1="88" y1="134" x2="88" y2="160" stroke="#fff" stroke-width="2.5" opacity=".45" stroke-linecap="round"/>
+      <ellipse cx="100" cy="194" rx="22" ry="4" fill="#000" opacity=".15"/>`,defs(id,c))},
+  orb(o){const id='a'+(++U),c=PAL[o.c||'quartz'];return svg(`${shadow(178,46)}<rect x="70" y="150" width="60" height="22" rx="6" fill="#2b2f45"/><circle cx="100" cy="100" r="56" fill="url(#${id}p)"/><circle cx="82" cy="80" r="16" fill="#fff" opacity=".55"/><path d="M60 110 Q100 140 140 104" stroke="#fff" stroke-opacity=".25" stroke-width="3" fill="none"/>`,defs(id,c))}
+};
+function spiralPath(cx,cy,r,turns,color,w){
+  let d='';const steps=Math.round(turns*60);
+  for(let i=0;i<=steps;i++){const t=i/steps*turns*Math.PI*2;const rr=r*(0.08+0.92*i/steps);const x=cx+rr*Math.cos(t),y=cy+rr*Math.sin(t);d+=(i?'L':'M')+x.toFixed(2)+' '+y.toFixed(2)}
+  return `<path d="${d}" fill="none" stroke="${color}" stroke-width="${w}" stroke-linecap="round"/>`;
+}
+function spiralSVG(color,turns=3.4){return `<svg viewBox="-50 -50 100 100" aria-hidden="true">${spiralPath(0,0,44,turns,color,turns>4?3:7.5)}</svg>`}
+$$('[data-spiral]').forEach(el=>el.innerHTML=spiralSVG(el.dataset.spiral,+el.dataset.turns||3.2));
+const art = (a)=>ART[a.t](a);
+
+/* ---------- DATA ---------- */
+const CATS = [
+  {id:'crystals',name:'Crystals & Stones',blurb:'Raw, polished, tumbled and palm stones — pocket pieces to display clusters.',art:{t:'cluster',c:'amethyst'},bg:'linear-gradient(150deg,#3b2a7a,#11183a)'},
+  {id:'jewellery',name:'Crystal Jewellery',blurb:'Pendants, bracelets and rings to carry your intention.',art:{t:'bracelet',c:'hematite'},bg:'linear-gradient(150deg,#1c3a5a,#0b1026)'},
+  {id:'home',name:'Lamps & Home',blurb:'Himalayan salt lamps and pieces for a calmer space.',art:{t:'lamp'},bg:'linear-gradient(150deg,#b1532e,#4a1d14)'},
+  {id:'candles',name:'Candles & Incense',blurb:'Light, scent and smoke for ritual and rest.',art:{t:'candle'},bg:'linear-gradient(150deg,#7a5a2a,#2a1c0a)'},
+  {id:'tools',name:'Spiritual Tools',blurb:'Tarot & oracle decks, journals and altar pieces.',art:{t:'deck'},bg:'linear-gradient(150deg,#2f4fa8,#11183a)'},
+  {id:'kits',name:'Kits & Gifts',blurb:'Curated crystal kits, sets and thoughtful gifts.',art:{t:'kit'},bg:'linear-gradient(150deg,#6b5bd2,#2b1f63)'}
+];
+const P = [
+  {id:'car-kit',name:'Car Protection Crystal Kit',cat:'kits',price:295,badge:['Bestseller','gold'],art:{t:'kit'},tint:'#e7defe',intent:'Confidence, calm & protection on the road',desc:'Five stones in an organza pouch for your car — traditionally associated with positive energy, calm, confidence and protection. A thoughtful little companion for your travels.',points:['Clear Quartz, Amethyst, Black Obsidian, Citrine & Hematite','Packed in an organza pouch — ready to gift','Keep in your cubby, console or hang from the mirror']},
+  {id:'salt-lamp',name:'Himalayan Salt Lamp',cat:'home',price:450,badge:['Favourite','iris'],art:{t:'lamp'},tint:'#ffe7d2',intent:'A warm, calming glow for any room',desc:'Natural Himalayan salt on a wooden base. Its gentle amber light creates a calming, cosy atmosphere — perfect for winding down in the evening.',points:['Natural salt crystal, every lamp unique','Wooden base, cable & bulb included','Soft, low light that’s easy on the eyes at night']},
+  {id:'hematite-bracelet',name:'Hematite Bead Bracelet',cat:'jewellery',price:120,art:{t:'bracelet',c:'hematite'},tint:'#e6e8ef',intent:'Grounding & inner calm',desc:'Polished hematite beads on a stretch cord. Traditionally used to ground, cool anger, calm the mind and promote inner peace.',points:['Polished hematite beads','Stretch fit — one size','Wear daily as a grounding reminder']},
+  {id:'amethyst-cluster',name:'Amethyst Cluster',cat:'crystals',price:380,badge:['Statement','iris'],art:{t:'cluster',c:'amethyst'},tint:'#eadfff',intent:'Calm, intuition & restful sleep',desc:'A sparkling cluster of amethyst points — a beautiful display piece for a bedside table, desk or altar, traditionally linked to calm and intuition.',points:['Natural amethyst cluster','Sizes vary — ask us for current pieces','Lovely for bedrooms & meditation spaces']},
+  {id:'rose-palm',name:'Rose Quartz Palm Stone',cat:'crystals',price:95,art:{t:'palm',c:'rose'},tint:'#ffe4ec',intent:'Self-love & compassion',desc:'A smooth, polished palm stone that sits comfortably in your hand. Rose quartz is the stone of love — for yourself and others.',points:['Polished, with a thumb-worry dip','Pocket & palm size','A gentle gift for someone you love']},
+  {id:'quartz-point',name:'Clear Quartz Point',cat:'crystals',price:150,art:{t:'point',c:'quartz'},tint:'#e9f0fa',intent:'Clarity & amplified intention',desc:'Known as the “master healer”, clear quartz is traditionally used to bring clarity and amplify intentions.',points:['Natural clear quartz point','Great for desks & altars','Pairs with any other stone']},
+  {id:'obsidian',name:'Black Obsidian Tumble',cat:'crystals',price:45,art:{t:'pebble',c:'obsidian'},tint:'#e3e4ea',intent:'Protection & release',desc:'A glossy tumbled black obsidian — traditionally a protective stone, used to shield and release what no longer serves you.',points:['Tumbled & polished','Pocket size','Popular for protection rituals']},
+  {id:'citrine-pendant',name:'Citrine Point Pendant',cat:'jewellery',price:220,badge:['New',''],art:{t:'pendant',c:'citrine'},tint:'#fff1cf',intent:'Abundance & optimism',desc:'A sunny citrine point on a fine chain. Traditionally associated with abundance, confidence and positive energy.',points:['Citrine point pendant','Chain included','Gift-ready in an organza pouch']},
+  {id:'chakra-set',name:'Seven Chakra Stone Set',cat:'kits',price:180,art:{t:'set'},tint:'#f0ecff',intent:'Balance from root to crown',desc:'Seven tumbled stones, one for each chakra — a beautiful starter set for meditation, layouts or simply carrying with you.',points:['7 tumbled stones','Includes a little guide card','Ideal first crystal set']},
+  {id:'intention-candle',name:'Intention Candle',cat:'candles',price:160,art:{t:'candle'},tint:'#f6ecdd',intent:'Set the tone for ritual or rest',desc:'A hand-poured candle in a glass jar for quiet evenings, journalling or setting an intention.',points:['Glass jar, reusable','Clean, slow burn','Pair with a crystal for gifting']},
+  {id:'incense',name:'Incense Sticks',cat:'candles',price:65,art:{t:'incense'},tint:'#e8e9f2',intent:'Cleanse & reset your space',desc:'Fragrant incense sticks to clear the air and mark the start of a ritual, meditation or simply a slower moment.',points:['Assorted scents — ask what’s in','Holder sold separately','Burn in a ventilated space']},
+  {id:'oracle-deck',name:'Tarot & Oracle Decks',cat:'tools',price:350,art:{t:'deck'},tint:'#e2e8fb',intent:'Guidance & reflection',desc:'A selection of tarot and oracle decks for daily pulls, reflection and guidance. Message us to see the current titles.',points:['Range of decks in stock','Great for beginners & experienced readers','Ask us for a recommendation']},
+  {id:'journal',name:'Reflection Journal',cat:'tools',price:140,art:{t:'journal'},tint:'#e9e4fb',intent:'Write it out, let it go',desc:'A beautiful journal for gratitude, intentions and the thoughts you need to put down. A simple, powerful coping tool.',points:['Hardcover, lay-flat','Ribbon marker','Pairs perfectly with a candle']},
+  {id:'quartz-sphere',name:'Crystal Sphere',cat:'home',price:320,art:{t:'orb',c:'lapis'},tint:'#e1e7fb',intent:'A centrepiece for your space',desc:'A polished crystal sphere on a stand — a calm, eye-catching focal point for a shelf, desk or altar.',points:['Polished sphere with stand','Stone varies — ask what’s in','Beautiful in natural light']}
+];
+const byId = Object.fromEntries(P.map(p=>[p.id,p]));
+const catName = id => (CATS.find(c=>c.id===id)||{}).name;
+
+/* ---------- HERO SLIDER ---------- */
+const SLIDES = [
+  {label:'Crystals',kicker:'Healing crystals · Durban',title:'Wisdom<br>to <em>nourish.</em>',text:'Crystals, candles, incense and spiritual tools — chosen one piece at a time, for ritual, reflection and everyday calm.',c1:['Shop the collection','#shop'],c2:['Ask about a stone','wa:Hi Indigo! Can you help me choose a stone?'],art:{t:'cluster',c:'amethyst'},bg:'radial-gradient(ellipse at 75% 45%,#5b3fb8 0,transparent 50%),radial-gradient(ellipse at 10% 10%,#1c3a5a 0,transparent 55%),linear-gradient(160deg,#120d36,#0b1026)',halo:'#8a63ff',tags:[['Amethyst','Calm · Intuition'],['One piece at a time','Hand-selected stock']]},
+  {label:'Car kit',kicker:'Featured · Car Protection Kit',title:'Drive with confidence <em>&amp; purity.</em>',text:'Clear Quartz, Amethyst, Black Obsidian, Citrine and Hematite — a grounded little companion for every journey.',c1:['Add kit to cart — R295','add:car-kit'],c2:['See what’s inside','view:car-kit'],art:{t:'kit'},bg:'radial-gradient(ellipse at 72% 50%,#6b5bd2 0,transparent 50%),radial-gradient(ellipse at 0% 100%,#2f4fa8 0,transparent 50%),linear-gradient(160deg,#1a1446,#0b1026)',halo:'#b6a4ff',tags:[['5 stones','In an organza pouch'],['R295','Order on WhatsApp']]},
+  {label:'Salt lamps',kicker:'Himalayan Salt Lamps',title:'Bring calm <em>into your space.</em>',text:'A soft amber glow for slower evenings, gentler light and a calmer, cosier room.',c1:['Add a salt lamp — R450','add:salt-lamp'],c2:['View lamps & home','cat:home'],art:{t:'lamp'},bg:'radial-gradient(ellipse at 72% 50%,#c4552a 0,transparent 48%),radial-gradient(ellipse at 10% 90%,#3b1a30 0,transparent 55%),linear-gradient(160deg,#2a0f14,#0b1026)',halo:'#ff9a55',tags:[['Natural salt','Every lamp unique'],['Warm glow','Perfect for evenings']]},
+  {label:'Community',kicker:'Wellness & life enhancement',title:'A safe, <em>supportive</em> space.',text:'More than a shop — Indigo shares coping tools and strategies, and hosts conversations that matter.',c1:['See what’s on','#community'],c2:['Our story','#about'],art:{t:'journal'},bg:'radial-gradient(ellipse at 75% 50%,#2f4fa8 0,transparent 50%),radial-gradient(ellipse at 0% 0%,#1c3a5a 0,transparent 55%),linear-gradient(160deg,#0f1d36,#0b1026)',halo:'#5d86ff',tags:[['#ConversationsForMen','with Dr Rama Naidu'],['Markets & talks','Durban & the South Coast']]}
+];
+const slidesEl=$('#slides'), dotsEl=$('#dots');
+SLIDES.forEach((s,i)=>{
+  const sp=Array.from({length:7},(_,k)=>`<span class="sparkle" style="left:${(13*k*7+i*11)%92+4}%;top:${(29*k+i*17)%86+6}%;animation-delay:${(k*.6).toFixed(1)}s"></span>`).join('');
+  slidesEl.insertAdjacentHTML('beforeend',`<div class="slide" role="group" aria-roledescription="slide" aria-label="${i+1} of ${SLIDES.length}">
+    <div class="slide-bg" style="background:${s.bg}"><div class="stars"></div></div>
+    <div class="wrap slide-in">
+      <div class="slide-copy">
+        <span class="kicker reveal"><i></i>${s.kicker}</span>
+        <h1 class="reveal">${s.title}</h1>
+        <p class="reveal">${s.text}</p>
+        <div class="ctas reveal">${ctaBtn(s.c1,'btn-gold')}${ctaBtn(s.c2,'btn-ghost')}</div>
+      </div>
+      <div class="slide-art">
+        <div class="art-stage"><div class="halo" style="background:${s.halo}"></div><div class="ring r3"></div><div class="ring"></div><div class="ring r2"></div><div class="art">${art(s.art)}</div>${sp}</div>
+        <div class="tag t1"><b>${s.tags[0][0]}</b><span>${s.tags[0][1]}</span></div>
+        <div class="tag t2"><b>${s.tags[1][0]}</b><span>${s.tags[1][1]}</span></div>
+      </div>
+    </div></div>`);
+  dotsEl.insertAdjacentHTML('beforeend',`<button class="dot" role="tab" aria-label="Go to slide ${i+1}: ${s.label}"><em style="font-style:normal">0${i+1} · ${s.label}</em><span class="bar"><i></i></span></button>`);
+});
+function ctaBtn([label,act],cls){
+  const arrow='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+  if(act.startsWith('#')) return `<a class="btn ${cls}" href="${act}">${label}${cls==='btn-gold'?arrow:''}</a>`;
+  if(act.startsWith('wa:')) return `<a class="btn ${cls}" href="https://wa.me/${WA}?text=${encodeURIComponent(act.slice(3))}" target="_blank" rel="noopener">${label}</a>`;
+  if(act.startsWith('add:')) return `<button class="btn ${cls}" data-add="${act.slice(4)}">${label}</button>`;
+  if(act.startsWith('view:')) return `<button class="btn ${cls}" data-view="${act.slice(5)}">${label}</button>`;
+  if(act.startsWith('cat:')) return `<a class="btn ${cls}" href="#shop" data-cat="${act.slice(4)}">${label}</a>`;
+}
+const hero=$('#hero'), slides=$$('.slide'), dots=$$('.dot');
+let cur=-1, timer=null; const DUR=6500;
+function go(n){
+  n=(n+slides.length)%slides.length; if(n===cur) return;
+  slides.forEach((s,i)=>{s.classList.toggle('active',i===n);s.setAttribute('aria-hidden',i!==n)});
+  dots.forEach((d,i)=>{d.classList.remove('active');d.setAttribute('aria-selected',i===n)});
+  void dotsEl.offsetWidth; dots[n].classList.add('active');
+  cur=n; restart();
+}
+function restart(){clearTimeout(timer); if(!hero.classList.contains('paused')) timer=setTimeout(()=>go(cur+1),DUR)}
+hero.style.setProperty('--dur',DUR+'ms');
+dots.forEach((d,i)=>d.addEventListener('click',()=>go(i)));
+$('#prev').onclick=()=>go(cur-1); $('#next').onclick=()=>go(cur+1);
+hero.addEventListener('mouseenter',()=>{hero.classList.add('paused');clearTimeout(timer)});
+hero.addEventListener('mouseleave',()=>{hero.classList.remove('paused');const a=dots[cur].querySelector('i');a.style.animation='none';void a.offsetWidth;a.style.animation='';restart()});
+let sx=null; hero.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});
+hero.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>45)go(cur+(dx<0?1:-1));sx=null});
+document.addEventListener('keydown',e=>{if(document.activeElement&&/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName))return;const r=hero.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1)});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)clearTimeout(timer);else restart()});
+go(0);
+
+/* ---------- CATEGORIES ---------- */
+$('#cats').innerHTML=CATS.map((c,i)=>`<a class="cat reveal-up ${i===0?'big':''}" href="#shop" data-cat="${c.id}" style="background:${c.bg}">
+  <div class="cat-art">${art(c.art)}</div><h3>${c.name}</h3><p>${c.blurb}</p><span class="go">Shop now →</span></a>`).join('');
+$('#footCats').innerHTML=CATS.map(c=>`<li><a href="#shop" data-cat="${c.id}">${c.name}</a></li>`).join('');
+
+/* ---------- SHOP ---------- */
+let filter='all', query='', sort='featured';
+$('#chips').innerHTML=[{id:'all',name:'All'}].concat(CATS).map(c=>`<button class="chip ${c.id==='all'?'on':''}" data-chip="${c.id}">${c.name}</button>`).join('');
+function renderGrid(){
+  let list=P.filter(p=>(filter==='all'||p.cat===filter)&&(!query||(p.name+' '+p.intent+' '+p.desc).toLowerCase().includes(query)));
+  if(sort==='low')list.sort((a,b)=>a.price-b.price);
+  if(sort==='high')list.sort((a,b)=>b.price-a.price);
+  if(sort==='az')list.sort((a,b)=>a.name.localeCompare(b.name));
+  $('#grid').innerHTML=list.length?list.map((p,i)=>`<article class="card" style="animation-delay:${i*45}ms">
+    <div class="thumb" data-view="${p.id}" style="background:radial-gradient(circle at 50% 45%,#fff 0,${p.tint} 70%)" role="button" tabindex="0" aria-label="Quick view ${p.name}">
+      ${p.badge?`<span class="badge ${p.badge[1]}">${p.badge[0]}</span>`:''}${art(p.art)}<span class="quick">Quick view</span></div>
+    <div class="info"><span class="cat-l">${catName(p.cat)}</span><h3>${p.name}</h3><span class="intent">${p.intent}</span>
+    <div class="row"><span class="price">${R(p.price)}</span><button class="add" data-add="${p.id}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>Add</button></div></div></article>`).join('')
+    :`<p class="empty">No pieces match that search — <a href="https://wa.me/${WA}?text=${encodeURIComponent('Hi Indigo! Do you have '+query+'?')}" target="_blank" rel="noopener" style="color:var(--indigo);text-decoration:underline">ask us on WhatsApp</a>, we may have it in store.</p>`;
+}
+function setFilter(id){filter=id;$$('.chip').forEach(c=>c.classList.toggle('on',c.dataset.chip===id));renderGrid()}
+$('#chips').addEventListener('click',e=>{const b=e.target.closest('[data-chip]');if(b)setFilter(b.dataset.chip)});
+$('#q').addEventListener('input',e=>{query=e.target.value.trim().toLowerCase();renderGrid()});
+$('#sort').addEventListener('change',e=>{sort=e.target.value;renderGrid()});
+renderGrid();
+
+/* ---------- KIT FEATURE ---------- */
+$('#kitArt').innerHTML=art({t:'kit'})+`<span class="pill" style="top:8%;left:8%"><i style="background:#9b6ee8"></i>Amethyst</span><span class="pill" style="top:20%;right:8%"><i style="background:#f2bf48"></i>Citrine</span><span class="pill" style="bottom:12%;left:10%"><i style="background:#24283c"></i>Black Obsidian</span>`;
+const KIT=[['quartz','Clear Quartz','Maintains a positive, calm energy in the vehicle'],['amethyst','Amethyst','Calm and patience on busy roads'],['obsidian','Black Obsidian','Traditionally used for protection'],['citrine','Citrine','Confidence and positive energy'],['hematite','Hematite','Grounding for every journey']];
+$('#kitStones').innerHTML=KIT.map(([c,n,d])=>`<li>${art({t:'pebble',c,rot:-10})}<div><b>${n}</b><span>${d}</span></div></li>`).join('');
+
+/* ---------- STONE FINDER ---------- */
+const INTENTS=[
+  {k:'Calm',s:'Stress & sleep',stone:'Amethyst',art:{t:'cluster',c:'amethyst'},pid:'amethyst-cluster',why:'Amethyst is traditionally associated with calm, intuition and restful sleep. Many keep a piece at the bedside or hold one during meditation.'},
+  {k:'Protection',s:'Shield your energy',stone:'Black Obsidian',art:{t:'pebble',c:'obsidian'},pid:'obsidian',why:'Black obsidian has long been used as a protective stone — carried to shield against negativity and help release what no longer serves you.'},
+  {k:'Grounding',s:'Feel steady',stone:'Hematite',art:{t:'bracelet',c:'hematite'},pid:'hematite-bracelet',why:'Hematite is traditionally used to ground, cool anger, calm the mind and promote inner peace — most often worn as a bracelet.'},
+  {k:'Love',s:'Self & others',stone:'Rose Quartz',art:{t:'palm',c:'rose'},pid:'rose-palm',why:'Rose quartz is the stone of unconditional love — a gentle reminder of compassion for yourself and the people around you.'},
+  {k:'Clarity',s:'Focus & intention',stone:'Clear Quartz',art:{t:'point',c:'quartz'},pid:'quartz-point',why:'Known as the “master healer”, clear quartz is traditionally used to bring clarity and amplify the intentions you set.'},
+  {k:'Abundance',s:'Optimism & success',stone:'Citrine',art:{t:'pendant',c:'citrine'},pid:'citrine-pendant',why:'Sunny citrine is associated with abundance, confidence and positive energy — a favourite for new beginnings.'}
+];
+$('#intents').innerHTML=INTENTS.map((x,i)=>`<button class="intent-btn ${i?'':'on'}" data-intent="${i}"><b>${x.k}</b><span>${x.s}</span></button>`).join('');
+function showIntent(i){const x=INTENTS[i],p=byId[x.pid];
+  $$('.intent-btn').forEach((b,j)=>b.classList.toggle('on',j===i));
+  $('#result').innerHTML=`<div class="r-art fade">${art(x.art)}</div><div class="fade"><span class="eyebrow" style="color:var(--gold2)">For ${x.k.toLowerCase()}</span><h3>${x.stone}</h3><p>${x.why}</p>
+  <div class="r-ctas"><button class="btn btn-gold" data-add="${p.id}">Add ${p.name} — ${R(p.price)}</button><a class="btn btn-ghost" href="https://wa.me/${WA}?text=${encodeURIComponent('Hi Indigo! I\'m looking for a stone for '+x.k.toLowerCase()+'. Can you help?')}" target="_blank" rel="noopener">Ask us</a></div>
+  <p class="note">Crystals are used for ritual and reflection, not as medical treatment.</p></div>`}
+$('#intents').addEventListener('click',e=>{const b=e.target.closest('[data-intent]');if(b)showIntent(+b.dataset.intent)});
+showIntent(0);
+
+/* ---------- CART ---------- */
+let cart={};
+try{cart=JSON.parse(localStorage.getItem('indigo_cart')||'{}')||{}}catch(e){cart={}}
+Object.keys(cart).forEach(k=>{if(!byId[k])delete cart[k]});
+const save=()=>{try{localStorage.setItem('indigo_cart',JSON.stringify(cart))}catch(e){}};
+const count=()=>Object.values(cart).reduce((a,b)=>a+b,0);
+const sub=()=>Object.entries(cart).reduce((a,[k,q])=>a+byId[k].price*q,0);
+function renderCart(){
+  const n=count(), cc=$('#cartCount');
+  cc.textContent=n; cc.classList.toggle('on',n>0);
+  const body=$('#cartBody');
+  if(!n){body.innerHTML=`<div class="d-empty">${art({t:'cluster',c:'amethyst'})}<p style="font-family:var(--serif);font-size:1.5rem;color:var(--text)">Your cart is empty</p><p>Find a piece that speaks to you.</p><a class="btn btn-dark" href="#shop" data-closecart style="margin-top:18px">Browse the shop</a></div>`;$('#cartFoot').style.display='none';return}
+  $('#cartFoot').style.display='';
+  body.innerHTML=Object.entries(cart).map(([k,q])=>{const p=byId[k];return `<div class="line"><div class="l-art" style="background:${p.tint}">${art(p.art)}</div>
+    <div><b>${p.name}</b><span class="l-price">${R(p.price)}</span><br><span class="qty"><button data-dec="${k}" aria-label="Decrease">−</button><span>${q}</span><button data-inc="${k}" aria-label="Increase">+</button></span></div>
+    <div style="text-align:right"><span class="price" style="font-size:1.15rem">${R(p.price*q)}</span><br><button class="remove" data-rm="${k}">Remove</button></div></div>`}).join('');
+  $('#subtotal').textContent=R(sub());
+}
+function add(id,btn){
+  cart[id]=(cart[id]||0)+1; save(); renderCart();
+  const cc=$('#cartCount');cc.classList.remove('bump');void cc.offsetWidth;cc.classList.add('bump');
+  if(btn&&btn.classList.contains('add')){const h=btn.innerHTML;btn.classList.add('done');btn.innerHTML='✓ Added';setTimeout(()=>{btn.classList.remove('done');btn.innerHTML=h},1300)}
+  toast(`<span>✦ ${byId[id].name} added</span><button data-opencart>View cart</button>`);
+}
+let tt; function toast(h){const t=$('#toast');t.innerHTML=h;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2800)}
+function openCart(){closeModal();$('#drawer').classList.add('on');$('#scrim').classList.add('on');$('#drawer').setAttribute('aria-hidden','false');document.body.style.overflow='hidden'}
+function closeCart(){$('#drawer').classList.remove('on');$('#scrim').classList.remove('on');$('#drawer').setAttribute('aria-hidden','true');document.body.style.overflow=''}
+$('#openCart').onclick=openCart; $('#closeCart').onclick=closeCart; $('#scrim').onclick=closeCart;
+$('#cartBody').addEventListener('click',e=>{const t=e.target;
+  if(t.dataset.inc){cart[t.dataset.inc]++}
+  else if(t.dataset.dec){if(--cart[t.dataset.dec]<=0)delete cart[t.dataset.dec]}
+  else if(t.dataset.rm){delete cart[t.dataset.rm]}
+  else if(t.closest('[data-closecart]')){closeCart();return}
+  else return;
+  save();renderCart()});
+$('#checkout').onclick=()=>{
+  const ship=($('input[name=ship]:checked')||{}).value, name=$('#cname').value.trim();
+  let msg='Hi Indigo! I\'d like to place an order:\n\n';
+  Object.entries(cart).forEach(([k,q])=>{const p=byId[k];msg+=`• ${q} × ${p.name} — ${R(p.price*q)}\n`});
+  msg+=`\nSubtotal: ${R(sub())}\nCollection: ${ship}`; if(name)msg+=`\nName: ${name}`;
+  msg+='\n\nPlease confirm availability and payment details. Thank you!';
+  window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`,'_blank','noopener');
+};
+renderCart();
+
+/* ---------- QUICK VIEW ---------- */
+const modal=$('#modal');
+function openModal(id){const p=byId[id];
+  $('#modalBox').innerHTML=`<button class="icon-btn m-close" data-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <div class="m-art" style="background:radial-gradient(circle at 50% 45%,#fff 0,${p.tint} 75%)">${art(p.art)}</div>
+  <div class="m-info"><span class="eyebrow">${catName(p.cat)}</span><h3>${p.name}</h3><span class="price">${R(p.price)}</span><p>${p.desc}</p><ul>${p.points.map(x=>`<li>${x}</li>`).join('')}</ul>
+  <div class="m-actions"><button class="btn btn-dark" data-add="${p.id}">Add to cart</button><a class="btn btn-line" href="https://wa.me/${WA}?text=${encodeURIComponent('Hi Indigo! Is the '+p.name+' in stock?')}" target="_blank" rel="noopener">Ask on WhatsApp</a></div></div>`;
+  modal.classList.add('on');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';setTimeout(()=>$('.m-close').focus(),50)}
+function closeModal(){if(!modal.classList.contains('on'))return;modal.classList.remove('on');modal.setAttribute('aria-hidden','true');document.body.style.overflow=''}
+modal.addEventListener('click',e=>{if(e.target.closest('[data-close]'))closeModal()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal();closeCart();$('#mobileMenu').classList.remove('on')}});
+
+/* ---------- GLOBAL DELEGATION ---------- */
+document.addEventListener('click',e=>{
+  const a=e.target.closest('[data-add]'); if(a){e.preventDefault();add(a.dataset.add,a);return}
+  const v=e.target.closest('[data-view]'); if(v){openModal(v.dataset.view);return}
+  const c=e.target.closest('[data-cat]'); if(c){setFilter(c.dataset.cat)}
+  if(e.target.closest('[data-opencart]')){openCart();$('#toast').classList.remove('on')}
+  if(e.target.closest('[data-focus-search]')){setTimeout(()=>$('#q').focus({preventScroll:true}),600)}
+  if(e.target.closest('#mobileMenu a')) $('#mobileMenu').classList.remove('on');
+});
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('.thumb[data-view]')){e.preventDefault();openModal(e.target.dataset.view)}});
+$('#burger').onclick=()=>$('#mobileMenu').classList.toggle('on');
+
+/* ---------- ENQUIRY ---------- */
+$('#enquiry').addEventListener('submit',e=>{e.preventDefault();
+  const type=$('input[name=type]:checked').value,name=$('#ename').value.trim(),m=$('#emsg').value.trim();
+  const msg=`Hi Indigo! My name is ${name}. I'm asking about ${type}:\n\n${m}`;
+  window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`,'_blank','noopener');
+});
+
+/* ---------- SCROLL FX ---------- */
+const nav=$('header.nav');
+addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>40),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}}),{threshold:.12});
+$$('.reveal-up').forEach(el=>io.observe(el));
+$('#yr').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
